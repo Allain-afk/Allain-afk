@@ -86,19 +86,17 @@ I’m a <b>Full‑Stack Web Developer</b> and <b>UI/UX enthusiast</b> focused on
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider"/>
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Allain-afk&theme=tokyonight&show_icons=true&count_private=true&hide_border=true&bg_color=1a1b27" alt="Allain's GitHub stats" height="180"/>
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Allain-afk&theme=tokyonight&hide_border=true&langs_count=8&layout=compact&bg_color=1a1b27" alt="Top Languages" height="180"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Allain-afk&theme=tokyonight" alt="Stats" height="180"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Allain-afk&theme=tokyonight" alt="Top Languages by Repo" height="180"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Allain-afk&theme=tokyonight" alt="Top Languages by Commit" height="180"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Allain-afk&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub Streak"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Allain-afk&theme=tokyonight" alt="Profile Details" width="95%"/>
 </p>
 
-<br/>
-
-<!-- Contribution Graph -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Allain-afk&theme=tokyo-night&hide_border=true&bg_color=1a1b27" alt="Contribution Graph" width="95%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Allain-afk&theme=tokyonight&utcOffset=8" alt="Productive Time" height="180"/>
 </p>
 
 <br/>
