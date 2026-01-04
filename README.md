@@ -85,28 +85,31 @@ I’m a <b>Full‑Stack Web Developer</b> and <b>UI/UX enthusiast</b> focused on
 </p>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider"/>
 
-<p align="center">
-  <table align="center">
-    <tr>
-      <td width="50%" align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=Allain-afk&theme=tokyonight&show_icons=true&count_private=true" alt="Allain's GitHub stats"/>
-        <br/>
-        <img src="https://streak-stats.demolab.com?user=Allain-afk&theme=tokyonight&hide_border=false" alt="Allain streak"/>
-      </td>
-      <td width="50%" align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Allain-afk&theme=tokyonight&hide_border=false&langs_count=10&layout=compact" alt="Top Languages"/>
-      </td>
-    </tr>
-  </table>
-  <br/>
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Allain-afk&theme=tokyonight&show_icons=true&count_private=true&hide_border=true&bg_color=1a1b27" alt="Allain's GitHub stats" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Allain-afk&theme=tokyonight&hide_border=true&langs_count=8&layout=compact&bg_color=1a1b27" alt="Top Languages" height="180"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Allain-afk&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub Streak"/>
+</div>
+
+<br/>
+
+<!-- Contribution Graph -->
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Allain-afk&theme=tokyo-night&hide_border=true&bg_color=1a1b27" alt="Contribution Graph" width="95%"/>
+</div>
+
+<br/>
 
 <!-- Visitor Counter -->
-<div align="center" style="display: flex; align-items: center; justify-content: center; gap: 12px;">
-  <img src="https://media.tenor.com/sNIbebDwG_EAAAAM/dedsec.gif" width="30" alt="left gif">
-  <img alt="profile views" src="https://komarev.com/ghpvc/?username=Allain-afk&style=for-the-badge&color=blueviolet">
-  <img src="https://media.tenor.com/sNIbebDwG_EAAAAM/dedsec.gif" width="30" alt="right gif">
-  <br/>
+<div align="center">
+  <img src="https://media.tenor.com/sNIbebDwG_EAAAAM/dedsec.gif" width="30" alt="left gif"/>
+  <img alt="profile views" src="https://komarev.com/ghpvc/?username=Allain-afk&style=for-the-badge&color=blueviolet"/>
+  <img src="https://media.tenor.com/sNIbebDwG_EAAAAM/dedsec.gif" width="30" alt="right gif"/>
 </div>
 
 <br/>
