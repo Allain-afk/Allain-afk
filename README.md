@@ -86,12 +86,12 @@ I’m a <b>Full‑Stack Web Developer</b> and <b>UI/UX enthusiast</b> focused on
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider"/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Allain-afk&theme=tokyonight&show_icons=true&count_private=true&hide_border=true&bg_color=1a1b27" alt="Allain's GitHub stats" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Allain-afk&theme=tokyonight&hide_border=true&langs_count=8&layout=compact&bg_color=1a1b27" alt="Top Languages" height="180"/>
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Allain-afk&theme=tokyonight&show_icons=true&count_private=true&hide_border=true&bg_color=1a1b27" alt="Allain's GitHub stats" height="180"/>
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Allain-afk&theme=tokyonight&hide_border=true&langs_count=8&layout=compact&bg_color=1a1b27" alt="Top Languages" height="180"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Allain-afk&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub Streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Allain-afk&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub Streak"/>
 </p>
 
 <br/>
