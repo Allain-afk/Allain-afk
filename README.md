@@ -86,14 +86,20 @@ I’m a <b>Full‑Stack Web Developer</b> and <b>UI/UX enthusiast</b> focused on
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider"/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Allain-afk&theme=tokyonight&show_icons=true&count_private=true&hide_border=true&bg_color=1a1b27" alt="Allain's GitHub stats" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Allain-afk&theme=tokyonight&hide_border=true&langs_count=8&layout=compact&bg_color=1a1b27" alt="Top Languages" height="180"/>
+  <a href="https://github.com/Allain-afk">
+    <img src="https://github-readme-stats.vercel.app/api?username=Allain-afk&theme=tokyonight&show_icons=true&count_private=true&hide_border=true&bg_color=1a1b27&cache_seconds=86400" alt="Allain's GitHub stats" height="180"/>
+  </a>
+  <a href="https://github.com/Allain-afk">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Allain-afk&theme=tokyonight&hide_border=true&langs_count=8&layout=compact&bg_color=1a1b27&cache_seconds=86400" alt="Top Languages" height="180"/>
+  </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Allain-afk&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub Streak"/>
+  <a href="https://github.com/Allain-afk">
+    <img src="https://streak-stats.demolab.com?user=Allain-afk&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub Streak"/>
+  </a>
 </div>
 
 <br/>
