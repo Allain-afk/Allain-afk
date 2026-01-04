@@ -85,42 +85,32 @@ I’m a <b>Full‑Stack Web Developer</b> and <b>UI/UX enthusiast</b> focused on
 </p>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider"/>
 
-<div align="center">
-  <a href="https://github.com/Allain-afk">
-    <img src="https://github-readme-stats.vercel.app/api?username=Allain-afk&theme=tokyonight&show_icons=true&count_private=true&hide_border=true&bg_color=1a1b27&cache_seconds=86400" alt="Allain's GitHub stats" height="180"/>
-  </a>
-  <a href="https://github.com/Allain-afk">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Allain-afk&theme=tokyonight&hide_border=true&langs_count=8&layout=compact&bg_color=1a1b27&cache_seconds=86400" alt="Top Languages" height="180"/>
-  </a>
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Allain-afk&theme=tokyonight&show_icons=true&count_private=true&hide_border=true&bg_color=1a1b27" alt="Allain's GitHub stats" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Allain-afk&theme=tokyonight&hide_border=true&langs_count=8&layout=compact&bg_color=1a1b27" alt="Top Languages" height="180"/>
+</p>
 
-<br/>
-
-<div align="center">
-  <a href="https://github.com/Allain-afk">
-    <img src="https://streak-stats.demolab.com?user=Allain-afk&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub Streak"/>
-  </a>
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Allain-afk&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub Streak"/>
+</p>
 
 <br/>
 
 <!-- Contribution Graph -->
-<div align="center">
+<p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Allain-afk&theme=tokyo-night&hide_border=true&bg_color=1a1b27" alt="Contribution Graph" width="95%"/>
-</div>
+</p>
 
 <br/>
 
 <!-- Visitor Counter -->
-<div align="center">
-  <img src="https://media.tenor.com/sNIbebDwG_EAAAAM/dedsec.gif" width="30" alt="left gif"/>
-  <img alt="profile views" src="https://komarev.com/ghpvc/?username=Allain-afk&style=for-the-badge&color=blueviolet"/>
-  <img src="https://media.tenor.com/sNIbebDwG_EAAAAM/dedsec.gif" width="30" alt="right gif"/>
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Allain-afk&style=for-the-badge&color=blueviolet" alt="profile views"/>
+</p>
 
 <br/>
 
-<img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%" alt="neon line bottom"/>
+<img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%" alt="neon line"/>
 
 
 
