@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="216" viewBox="0 0 880 216" role="img" aria-label="Allain Ralph Legaspi — Full-Stack Developer &amp; UI/UX Designer">
+  <defs>
+    <clipPath id="hero-clip-light">
+      <rect x="0.5" y="0.5" width="879" height="215" rx="16"/>
+    </clipPath>
+    <pattern id="hero-dots-light" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#D6DBE5"/>
+    </pattern>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.38; }
+    }
+    .pulse { animation: pulse-dot 2.4s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse { animation: none; }
+    }
+  </style>
+
+  <!-- Base Frame -->
+  <rect x="0.5" y="0.5" width="879" height="215" rx="16" fill="#FFFFFF" stroke="#D8DDE6"/>
+
+  <!-- Right Panel Subtle Grid -->
+  <g clip-path="url(#hero-clip-light)">
+    <rect x="592" y="0" width="288" height="216" fill="url(#hero-dots-light)"/>
+  </g>
+  <line x1="592" y1="16" x2="592" y2="200" stroke="#D8DDE6" stroke-width="1"/>
+
+  <!-- Left Editorial Masthead -->
+  <g>
+    <rect x="32" y="24" width="218" height="24" rx="12" fill="#ECFDF3" stroke="#A7F3D0" stroke-width="1"/>
+    <circle class="pulse" cx="46" cy="36" r="3.5" fill="#129A4E"/>
+    <text x="58" y="39.5" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.4" fill="#0F6B3C">OPEN TO COLLAB · PH · UTC+8</text>
+
+    <text x="32" y="86" class="sans" font-size="30" font-weight="800" letter-spacing="-0.6" fill="#0B0C0E">Allain Ralph Legaspi</text>
+    <text x="32" y="113" class="sans" font-size="14" font-weight="600" fill="#434B59">Full-Stack Developer &amp; UI/UX Designer <tspan fill="#646E80" font-weight="500">· “Bug coder, not debugger.”</tspan></text>
+    <text x="32" y="142" class="sans" font-size="13" font-weight="400" fill="#646E80">Building clean, fast web &amp; mobile products across TypeScript, React, Flutter &amp; Lua.</text>
+
+    <line x1="32" y1="164" x2="564" y2="164" stroke="#E6E9F0" stroke-width="1"/>
+    <text x="32" y="187" class="mono" font-size="11.5" font-weight="500" fill="#434B59">@Allain-afk<tspan fill="#646E80">  ·  </tspan>allainafk.dev<tspan fill="#646E80">  ·  </tspan>hello@allainafk.dev</text>
+  </g>
+
+  <!-- Right Identity Plate -->
+  <g>
+    <text x="614" y="40" class="mono" font-size="11" font-weight="700" letter-spacing="0.9" fill="#646E80">2026 WRAPPED</text>
+    <rect x="780" y="24" width="68" height="22" rx="11" fill="#C8FF32" stroke="#9FD110" stroke-width="1"/>
+    <text x="814" y="38.5" class="mono" font-size="10.5" font-weight="800" text-anchor="middle" fill="#0B0C0E">TOP 1%</text>
+
+    <!-- Power Level Card -->
+    <rect x="614" y="58" width="234" height="58" rx="10" fill="#F7F8FA" stroke="#D8DDE6" stroke-width="1"/>
+    <rect x="626" y="72" width="30" height="30" rx="8" fill="#DCFCE7"/>
+    <path d="M641 78 L647 87 L641 96 L635 87 Z" fill="#129A4E"/>
+    <text x="668" y="83" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#646E80">POWER LEVEL</text>
+    <text x="668" y="104" class="sans" font-size="17" font-weight="800" letter-spacing="-0.2" fill="#0B0C0E">Sage Mode</text>
+
+    <!-- Telemetry Summary Rows -->
+    <text x="614" y="139" class="mono" font-size="10.5" font-weight="600" fill="#646E80">PRIMARY</text>
+    <text x="848" y="139" class="sans" font-size="12" font-weight="700" text-anchor="end" fill="#0B0C0E">TypeScript (50%)</text>
+    <line x1="614" y1="149" x2="848" y2="149" stroke="#E6E9F0" stroke-width="1"/>
+
+    <text x="614" y="165" class="mono" font-size="10.5" font-weight="600" fill="#646E80">PEAK</text>
+    <text x="848" y="165" class="sans" font-size="12" font-weight="700" text-anchor="end" fill="#0B0C0E">March · Sundays</text>
+    <line x1="614" y1="175" x2="848" y2="175" stroke="#E6E9F0" stroke-width="1"/>
+
+    <text x="614" y="191" class="mono" font-size="10.5" font-weight="600" fill="#646E80">STREAK</text>
+    <text x="848" y="191" class="sans" font-size="12" font-weight="700" text-anchor="end" fill="#0B0C0E">109 days</text>
+  </g>
+</svg>

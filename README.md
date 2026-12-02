@@ -1,114 +1,72 @@
-<img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%" alt="neon line" />
-
-<h1><b>Hi there, I'm </b><a href="https://github.com/Allain-afk">Allain</a> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" alt="wave"/></h1>
-
-<p>
-  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="35" alt="about me icon"/>
-  &nbsp;<b>About me</b>
-</p>
-
-<img align="right" width="220" alt="right gif" src="https://media.tenor.com/XP4tw9P1yFoAAAAM/dedsec.gif"/>
-
-I’m a <b>Full‑Stack Web Developer</b> and <b>UI/UX enthusiast</b> focused on building clean, fast, and accessible web apps. I love Python, React, and great product design. Currently exploring TypeScript, Next.js, and improving UX workflows in Figma.
-
-- 🧭 Favorite framework: <b>Flutter</b> — Flutter + Dart help me build mobile‑first apps with ease.
-- 🚀 I like shipping useful tools and delightful interfaces.
-- 📚 Always learning—currently deepening <i>TypeScript</i> and <i>Django REST</i>.
-- 💬 Open to collaboration and code reviews.
-- 🎮 Outside tech: games, music, and the occasional design jam.
-- 📫 Reach me: <a href="mailto:alegaspi_ccs@uspf.edu.ph">alegaspi_ccs@uspf.edu.ph</a>
-
-<br/>
-
-<!-- Profile Trophies -->
 <div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Allain-afk&theme=dark_lover&row=1&column=7&margin-h=15&margin-w=5&no-bg=true" alt="GitHub Trophies" width="84%" />
-  </a>
+
+<!-- HERO MASTHEAD -->
+<a href="https://allainafk.dev/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-dark.svg" alt="Allain Ralph Legaspi — Full-Stack Developer & UI/UX Designer (2026 Wrapped: Top 1%, Sage Mode)" width="880" />
+  </picture>
+</a>
+
+<br /><br />
+
+<!-- CONNECT STRIP -->
+<a href="https://allainafk.dev/">
+  <img src="https://img.shields.io/badge/Portfolio-allainafk.dev-0B0C0E?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://www.linkedin.com/in/allain-ralph-legaspi-255a05245/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0B0C0E?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://www.instagram.com/allainlegaspi/">
+  <img src="https://img.shields.io/badge/Instagram-@allainlegaspi-0B0C0E?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="mailto:hello@allainafk.dev">
+  <img src="https://img.shields.io/badge/Email-hello%40allainafk.dev-0B0C0E?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+<br /><br />
+
+<!-- 2026 WRAPPED TELEMETRY -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+  <img src="./assets/stats-dark.svg" alt="2026 GitHub Wrapped: 2,321 commits, 109-day streak, 96 stars across 62 public repos, Best Month March, Best Day Sunday, Sage Mode (Top 1%), TypeScript 50%, Lua 14%, Python 13%, JavaScript 12%, Dart 11%" width="880" />
+</picture>
+
+<br /><br />
+
+<!-- ENGINEERING STACK MATRIX -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img src="./assets/stack-dark.svg" alt="Engineering Stack: TypeScript, Lua, Python, JavaScript, Dart, React, Next.js, Flutter, Tailwind CSS, Figma, Node.js, Django REST, Flask, PostgreSQL, MongoDB, MySQL, Git, Docker, Vercel" width="880" />
+</picture>
+
 </div>
 
-<!-- Social Links -->
+<br />
+
+### Selected Work
+
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| [**allainafk.dev**](https://allainafk.dev/) | Personal portfolio, design system & case studies | `TypeScript` · `React` |
+| [**PC_Monitoring**](https://github.com/Allain-afk/PC_Monitoring) | Lightweight Windows hardware monitor — live CPU, GPU, RAM & disk telemetry | `C#` · `Desktop` |
+| [**ExpenseTrackerPWA**](https://github.com/Allain-afk/ExpenseTrackerPWA) | Progressive Web App for mobile-first personal expense tracking | `TypeScript` · `PWA` |
+| [**Allain-Hub**](https://github.com/Allain-afk/Allain-Hub) | Modular script hub & lightweight automation tooling | `Lua` · `Tooling` |
+
+<br />
+
+### Notes & Beyond
+
+- **Favorite mobile toolkit:** **Flutter + Dart** for shipping responsive, mobile-first apps quickly.
+- **Currently sharpening:** **TypeScript** architecture, **Next.js**, **Django REST**, and **Figma** design-to-code workflows.
+- **Open to:** product collaborations, UI/UX design systems, and thoughtful code reviews.
+- **Off-screen:** games, music, and design jams — reach me at [hello@allainafk.dev](mailto:hello@allainafk.dev) or [allainralphlegaspi@gmail.com](mailto:allainralphlegaspi@gmail.com).
+
+<br />
+
 <div align="center">
-  <a href="mailto:allainralphlegaspi@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=000000" alt="gmail"/></a>
-  <a href="https://www.linkedin.com/in/allain-ralph-legaspi-255a05245/"><img src="https://img.shields.io/badge/LinkedIn-%2312100E.svg?&style=for-the-badge&logo=linkedin&logoColor=white&color=000000" alt="linkedin"/></a>
-  <a href="https://www.instagram.com/allainlegaspi/"><img src="https://img.shields.io/badge/Instagram-%2312100E.svg?&style=for-the-badge&logo=instagram&logoColor=white&color=000000" alt="instagram"/></a>
-  <a href="https://x.com/"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&color=000000" alt="twitter"/></a>
-  <a href="https://allain-afk-dev.vercel.app/"><img src="https://img.shields.io/badge/Website-%23000000.svg?&style=for-the-badge&logo=google-chrome&logoColor=white&color=000000" alt="website"/></a>
+  <sub>2026 Edition · Crafted with custom dual-theme SVGs · Run <code>node scripts/generate-assets.mjs</code> after updating <code>stats.json</code></sub>
 </div>
-
-<br/>
-
-<p>
-  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30" alt="skills"/>
-  &nbsp; <b>Skills</b>
-</p>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider"/>
-
-<!-- Skills Grid -->
-
-###### Languages & Syntax
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-###### Frontend
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2306B6D4.svg?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
-###### Backend & Frameworks
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![HTMX](https://img.shields.io/badge/HTMX-1B1F24?style=for-the-badge&logo=html5&logoColor=white)
-
-###### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-
-###### Tools & DevOps
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-
-<br/>
-
-<!-- GitHub Stats -->
-<p>
-  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35" alt="stats"/>&nbsp;<b>GitHub Stats</b>
-</p>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider"/>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Allain-afk&theme=tokyonight" alt="Stats" height="180"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Allain-afk&theme=tokyonight" alt="Top Languages by Repo" height="180"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Allain-afk&theme=tokyonight" alt="Top Languages by Commit" height="180"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Allain-afk&theme=tokyonight" alt="Profile Details" width="95%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Allain-afk&theme=tokyonight&utcOffset=8" alt="Productive Time" height="180"/>
-</p>
-
-<br/>
-
-<!-- Visitor Counter -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Allain-afk&style=for-the-badge&color=blueviolet" alt="profile views"/>
-</p>
-
-<br/>
-
-<img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%" alt="neon line"/>
-
-
-

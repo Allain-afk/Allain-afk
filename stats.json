@@ -1,0 +1,55 @@
+{
+  "year": 2026,
+  "handle": "Allain-afk",
+  "name": "Allain Ralph Legaspi",
+  "role": "Full-Stack Developer & UI/UX Designer",
+  "tagline": "Bug coder, not debugger.",
+  "bio": "Building clean, fast web & mobile products across TypeScript, React, Flutter & Lua.",
+  "location": "PH · UTC+8",
+  "website": "allainafk.dev",
+  "email": "hello@allainafk.dev",
+  "rank": "Top 1%",
+  "powerLevel": "Sage Mode",
+  "metrics": {
+    "commits": 2321,
+    "streakDays": 109,
+    "stars": 96,
+    "publicRepos": 62,
+    "bestMonth": "March",
+    "bestDay": "Sun"
+  },
+  "monthlyCommits": [28, 58, 100, 58, 38, 6, 6, 6, 18, 14, 28, 6],
+  "languages": [
+    { "name": "TypeScript", "pct": 50, "color": "#C8FF32" },
+    { "name": "Lua", "pct": 14, "color": "#FF4DB8" },
+    { "name": "Python", "pct": 13, "color": "#C9B6FF" },
+    { "name": "JavaScript", "pct": 12, "color": "#FF6B1A" },
+    { "name": "Dart", "pct": 11, "color": "#2E5BFF" }
+  ],
+  "stack": [
+    {
+      "index": "01",
+      "title": "LANGUAGES",
+      "accent": "#C8FF32",
+      "items": ["TypeScript", "Lua", "Python", "JavaScript", "Dart", "HTML / CSS"]
+    },
+    {
+      "index": "02",
+      "title": "FRONTEND & UI",
+      "accent": "#FF4DB8",
+      "items": ["React", "Next.js", "Flutter", "Tailwind CSS", "Figma"]
+    },
+    {
+      "index": "03",
+      "title": "BACKEND & DATA",
+      "accent": "#C9B6FF",
+      "items": ["Node.js", "Django REST", "Flask", "PostgreSQL", "MongoDB", "MySQL"]
+    },
+    {
+      "index": "04",
+      "title": "TOOLING & SHIP",
+      "accent": "#2E5BFF",
+      "items": ["Git & GitHub", "Docker", "Vercel", "HTMX", "UI / UX"]
+    }
+  ]
+}
