@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="213" height="54" viewBox="0 0 213 54" role="img" aria-label="LINKEDIN: Allain Legaspi">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- Card Frame -->
+  <rect x="0.5" y="0.5" width="212" height="53" rx="12" fill="#0B0C0E" stroke="#262A34"/>
+
+  <!-- Icon Container -->
+  <rect x="11" y="11" width="32" height="32" rx="8" fill="#101A36" stroke="#1E356E" stroke-width="1"/>
+  <g>
+    <circle cx="22.1" cy="22.2" r="1.25" fill="#6E94FF"/>
+    <rect x="21" y="24.8" width="2.2" height="7.2" rx="0.6" fill="#6E94FF"/>
+    <path d="M25.5 24.8 H27.6 V25.9 C28.1 25.1 29.1 24.6 30.2 24.6 C32.1 24.6 33.1 25.8 33.1 27.9 V32 H30.9 V28.3 C30.9 27.2 30.4 26.6 29.4 26.6 C28.4 26.6 27.7 27.3 27.7 28.4 V32 H25.5 Z" fill="#6E94FF"/>
+  </g>
+
+  <!-- Text Stack -->
+  <text x="53" y="23" class="mono" font-size="9" font-weight="700" letter-spacing="0.8" fill="#788296">LINKEDIN</text>
+  <text x="53" y="39" class="sans" font-size="12.5" font-weight="700" letter-spacing="-0.1" fill="#F4F5F7">Allain Legaspi</text>
+
+  <!-- External Link Arrow -->
+  <path d="M192 30 L198 24 M193.5 24 H198 V28.5" fill="none" stroke="#788296" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

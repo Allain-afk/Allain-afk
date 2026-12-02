@@ -33,7 +33,13 @@ const THEMES = {
     emerald: '#22D874',
     emeraldSoft: '#123322',
     limeStroke: 'none',
-    mosaic: ['#181B22', '#103823', '#146238', '#1BA458', '#2CE67F']
+    mosaic: ['#181B22', '#103823', '#146238', '#1BA458', '#2CE67F'],
+    socialAccents: {
+      lime: { boxBg: '#19220C', boxStroke: '#364E12', iconColor: '#C8FF32' },
+      cobalt: { boxBg: '#101A36', boxStroke: '#1E356E', iconColor: '#6E94FF' },
+      pink: { boxBg: '#2A1221', boxStroke: '#571E42', iconColor: '#FF4DB8' },
+      lavender: { boxBg: '#1F1B2E', boxStroke: '#3D3363', iconColor: '#C9B6FF' }
+    }
   },
   light: {
     canvasBg: '#FFFFFF',
@@ -54,7 +60,13 @@ const THEMES = {
     emerald: '#129A4E',
     emeraldSoft: '#DCFCE7',
     limeStroke: '#9FD110',
-    mosaic: ['#E6E9F0', '#9BE9A8', '#40C463', '#239A3B', '#146D28']
+    mosaic: ['#E6E9F0', '#9BE9A8', '#40C463', '#239A3B', '#146D28'],
+    socialAccents: {
+      lime: { boxBg: '#F1FAD4', boxStroke: '#B9E23C', iconColor: '#3E5B00' },
+      cobalt: { boxBg: '#EEF2FF', boxStroke: '#C7D6FF', iconColor: '#1E46E6' },
+      pink: { boxBg: '#FFF0F8', boxStroke: '#FBCFE8', iconColor: '#C81E78' },
+      lavender: { boxBg: '#F4F0FF', boxStroke: '#DDD2FE', iconColor: '#5B3CC4' }
+    }
   }
 };
 
@@ -384,10 +396,74 @@ ${columnGroups.join('\n')}
 `;
 }
 
+function getSocialIconMarkup(id, color) {
+  switch (id) {
+    case 'portfolio':
+      return `<circle cx="27" cy="27" r="7.5" fill="none" stroke="${color}" stroke-width="1.55"/>
+    <ellipse cx="27" cy="27" rx="3.2" ry="7.5" fill="none" stroke="${color}" stroke-width="1.45"/>
+    <line x1="19.5" y1="27" x2="34.5" y2="27" stroke="${color}" stroke-width="1.45"/>`;
+    case 'linkedin':
+      return `<circle cx="22.1" cy="22.2" r="1.25" fill="${color}"/>
+    <rect x="21" y="24.8" width="2.2" height="7.2" rx="0.6" fill="${color}"/>
+    <path d="M25.5 24.8 H27.6 V25.9 C28.1 25.1 29.1 24.6 30.2 24.6 C32.1 24.6 33.1 25.8 33.1 27.9 V32 H30.9 V28.3 C30.9 27.2 30.4 26.6 29.4 26.6 C28.4 26.6 27.7 27.3 27.7 28.4 V32 H25.5 Z" fill="${color}"/>`;
+    case 'instagram':
+      return `<rect x="19.5" y="19.5" width="15" height="15" rx="4.2" fill="none" stroke="${color}" stroke-width="1.6"/>
+    <circle cx="27" cy="27" r="3.4" fill="none" stroke="${color}" stroke-width="1.6"/>
+    <circle cx="31.5" cy="22.5" r="1.05" fill="${color}"/>`;
+    case 'email':
+      return `<rect x="19" y="21" width="16" height="12" rx="2.4" fill="none" stroke="${color}" stroke-width="1.6"/>
+    <path d="M19.7 22.1 L27 27.6 L34.3 22.1" fill="none" stroke="${color}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>`;
+    default:
+      return `<circle cx="27" cy="27" r="5" fill="${color}"/>`;
+  }
+}
+
+function buildSocialCardSvg(social, themeName, t) {
+  const w = 213;
+  const h = 54;
+  const accent = t.socialAccents[social.accent];
+  const valueFontSize = social.value.length >= 17 ? '11.5' : '12.5';
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(social.label)}: ${esc(social.value)}">
+  <style>
+    .sans { font-family: ${SANS}; }
+    .mono { font-family: ${MONO}; }
+  </style>
+
+  <!-- Card Frame -->
+  <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="12" fill="${t.canvasBg}" stroke="${t.border}"/>
+
+  <!-- Icon Container -->
+  <rect x="11" y="11" width="32" height="32" rx="8" fill="${accent.boxBg}" stroke="${accent.boxStroke}" stroke-width="1"/>
+  <g>
+    ${getSocialIconMarkup(social.id, accent.iconColor)}
+  </g>
+
+  <!-- Text Stack -->
+  <text x="53" y="23" class="mono" font-size="9" font-weight="700" letter-spacing="0.8" fill="${t.textMuted}">${esc(social.label)}</text>
+  <text x="53" y="39" class="sans" font-size="${valueFontSize}" font-weight="700" letter-spacing="-0.1" fill="${t.textPrimary}">${esc(social.value)}</text>
+
+  <!-- External Link Arrow -->
+  <path d="M192 30 L198 24 M193.5 24 H198 V28.5" fill="none" stroke="${t.textMuted}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+`;
+}
+
+let count = 0;
 for (const [themeName, themeTokens] of Object.entries(THEMES)) {
   fs.writeFileSync(path.join(assetsDir, `hero-${themeName}.svg`), buildHeroSvg(themeName, themeTokens), 'utf8');
   fs.writeFileSync(path.join(assetsDir, `stats-${themeName}.svg`), buildStatsSvg(themeName, themeTokens), 'utf8');
   fs.writeFileSync(path.join(assetsDir, `stack-${themeName}.svg`), buildStackSvg(themeName, themeTokens), 'utf8');
+  count += 3;
+
+  for (const social of stats.socials) {
+    fs.writeFileSync(
+      path.join(assetsDir, `social-${social.id}-${themeName}.svg`),
+      buildSocialCardSvg(social, themeName, themeTokens),
+      'utf8'
+    );
+    count += 1;
+  }
 }
 
-console.log('Generated 6 SVG assets in', assetsDir);
+console.log(`Generated ${count} SVG assets in`, assetsDir);

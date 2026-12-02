@@ -12,18 +12,7 @@
 <br /><br />
 
 <!-- CONNECT STRIP -->
-<a href="https://allainafk.dev/">
-  <img src="https://img.shields.io/badge/Portfolio-allainafk.dev-0B0C0E?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/allain-ralph-legaspi-255a05245/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0B0C0E?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://www.instagram.com/allainlegaspi/">
-  <img src="https://img.shields.io/badge/Instagram-@allainlegaspi-0B0C0E?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="mailto:hello@allainafk.dev">
-  <img src="https://img.shields.io/badge/Email-hello%40allainafk.dev-0B0C0E?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-</a>
+<a href="https://allainafk.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/social-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/social-portfolio-light.svg" /><img src="./assets/social-portfolio-dark.svg" alt="Portfolio: allainafk.dev" width="213" /></picture></a>&nbsp;<a href="https://www.linkedin.com/in/allain-ralph-legaspi-255a05245/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/social-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/social-linkedin-light.svg" /><img src="./assets/social-linkedin-dark.svg" alt="LinkedIn: Allain Legaspi" width="213" /></picture></a>&nbsp;<a href="https://www.instagram.com/itsallain_/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/social-instagram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/social-instagram-light.svg" /><img src="./assets/social-instagram-dark.svg" alt="Instagram: @itsallain_" width="213" /></picture></a>&nbsp;<a href="mailto:hello@allainafk.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/social-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/social-email-light.svg" /><img src="./assets/social-email-dark.svg" alt="Email: hello@allainafk.dev" width="213" /></picture></a>
 
 <br /><br />
 
@@ -68,5 +57,5 @@
 <br />
 
 <div align="center">
-  <sub>2026 Edition · Crafted with custom dual-theme SVGs · Run <code>node scripts/generate-assets.mjs</code> after updating <code>stats.json</code></sub>
+  <sub>2027 Edition · Crafted with custom dual-theme SVGs</sub>
 </div>

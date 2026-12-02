@@ -10,6 +10,12 @@
   "email": "hello@allainafk.dev",
   "rank": "Top 1%",
   "powerLevel": "Sage Mode",
+  "socials": [
+    { "id": "portfolio", "label": "PORTFOLIO", "value": "allainafk.dev", "href": "https://allainafk.dev/", "accent": "lime" },
+    { "id": "linkedin", "label": "LINKEDIN", "value": "Allain Legaspi", "href": "https://www.linkedin.com/in/allain-ralph-legaspi-255a05245/", "accent": "cobalt" },
+    { "id": "instagram", "label": "INSTAGRAM", "value": "@itsallain_", "href": "https://www.instagram.com/itsallain_/", "accent": "pink" },
+    { "id": "email", "label": "EMAIL", "value": "hello@allainafk.dev", "href": "mailto:hello@allainafk.dev", "accent": "lavender" }
+  ],
   "metrics": {
     "commits": 2321,
     "streakDays": 109,
